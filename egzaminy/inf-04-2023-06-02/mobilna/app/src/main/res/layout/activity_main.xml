@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/main"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvNaglowek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Właściwości czcionki"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="15dp" />
+
+    <TextView
+        android:id="@+id/tvRozmiar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rozmiar: 15"
+        android:textSize="20sp"
+        android:textColor="#000000"
+        android:layout_marginBottom="10dp" />
+
+    <SeekBar
+        android:id="@+id/seekBarCzcionka"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="40"
+        android:progress="15"
+        android:layout_marginBottom="30dp" />
+
+    <TextView
+        android:id="@+id/tvCytat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dzień dobry"
+        android:textSize="15sp"
+        android:textColor="#FFFFFF"
+        android:background="#558B2F"
+        android:padding="15dp"
+        android:gravity="center"
+        android:layout_marginBottom="30dp" />
+
+    <Button
+        android:id="@+id/btnZmienTekst"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="&gt;&gt;"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#558B2F"
+        android:gravity="center" />
+
+</LinearLayout>
